@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jessica Ojeda — Marketing Student & Professional</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">JO</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">MARKETING</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Marketing Student · Rutgers Business School</p>
+      <h1 class="hero-name reveal delay-1">Jessica<br /><em>Ojeda</em></h1>
+      <p class="hero-tagline reveal delay-2">
+        Customer-focused, detail-driven, and passionate about building<br />
+        brands that connect with people.
+      </p>
+      <div class="hero-cta reveal delay-3">
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        <a href="#experience" class="btn btn-ghost">View Experience</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-deco-circle"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-label-col">
+        <span class="section-label">About Me</span>
+      </div>
+      <div class="about-text-col reveal">
+        <h2 class="section-heading">Blending creativity<br />with strategy</h2>
+        <p class="body-text">
+          I'm Jessica Ojeda, a Marketing student at Rutgers Business School (Class of 2027) 
+          with a 3.3 GPA and a passion for understanding what makes people choose one brand 
+          over another. I recently earned my Associate's in Liberal Arts from Essex County 
+          College — graduating Dean's List with a 4.0.
+        </p>
+        <p class="body-text">
+          Outside the classroom, I've built real-world skills in fast-paced retail environments, 
+          learning how to read a room, serve customers, and keep operations running smoothly. 
+          I'm bilingual in English and Spanish, and I bring that same cross-cultural awareness 
+          into everything I do.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">3.3</span>
+            <span class="stat-label">GPA · RBS</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">4.0</span>
+            <span class="stat-label">GPA · Essex CC</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Languages</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Experience</span>
+        <h2 class="section-heading">Where I've grown</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Job Card -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="card-meta">
+              <span class="card-date">Jul 2025 — Present</span>
+              <span class="card-badge">Current</span>
+            </div>
+            <h3 class="card-title">Cashier</h3>
+            <p class="card-company">TJX Companies · Elizabeth, NJ</p>
+            <ul class="card-bullets">
+              <li>Served 50+ customers per shift, resolving product questions, returns, and inquiries in a high-volume retail environment</li>
+              <li>Operated POS systems to process cash, credit, and gift card transactions with accuracy</li>
+              <li>Coordinated inventory flow — unpacking shipments, sensor-tagging items, and replenishing shelves</li>
+              <li>Collaborated cross-functionally to meet daily operational and customer service goals</li>
+              <li>Upheld loss prevention, safety, and opening/closing procedures</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education Card 1 -->
+        <div class="timeline-item reveal delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card card-edu">
+            <div class="card-meta">
+              <span class="card-date">Expected May 2027</span>
+              <span class="card-badge card-badge-edu">Education</span>
+            </div>
+            <h3 class="card-title">B.S. in Marketing</h3>
+            <p class="card-company">Rutgers Business School · Newark, NJ</p>
+            <p class="card-note">GPA: 3.3</p>
+          </div>
+        </div>
+
+        <!-- Education Card 2 -->
+        <div class="timeline-item reveal delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card card-edu">
+            <div class="card-meta">
+              <span class="card-date">May 2025</span>
+              <span class="card-badge card-badge-edu">Education</span>
+            </div>
+            <h3 class="card-title">A.A. in Liberal Arts</h3>
+            <p class="card-company">Essex County College · Newark, NJ</p>
+            <p class="card-note">GPA: 4.0 · Dean's List</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Skills</span>
+        <h2 class="section-heading">What I bring to the table</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon">💼</div>
+          <h4>Microsoft Office</h4>
+          <p>Word, Excel, PowerPoint — comfortable building reports, decks, and data sheets</p>
+        </div>
+        <div class="skill-card reveal delay-1">
+          <div class="skill-icon">🤝</div>
+          <h4>Customer Service</h4>
+          <p>Experienced handling high volumes of customers with empathy and professionalism</p>
+        </div>
+        <div class="skill-card reveal delay-2">
+          <div class="skill-icon">🗣️</div>
+          <h4>Communication</h4>
+          <p>Clear, confident communicator — written, verbal, and cross-cultural</p>
+        </div>
+        <div class="skill-card reveal delay-3">
+          <div class="skill-icon">⏱️</div>
+          <h4>Time Management</h4>
+          <p>Balancing full-time coursework, work, and responsibilities without missing a beat</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">👥</div>
+          <h4>Teamwork</h4>
+          <p>Collaborative by nature — I make teams run smoother, not harder</p>
+        </div>
+        <div class="skill-card reveal delay-1">
+          <div class="skill-icon">🌎</div>
+          <h4>Bilingual</h4>
+          <p>Native English · Fluent Spanish — able to serve and connect with broader audiences</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-inner reveal">
+      <span class="section-label">Contact</span>
+      <h2 class="section-heading">Let's connect</h2>
+      <p class="body-text contact-sub">
+        I'm open to internships, part-time marketing roles, and collaborative opportunities. 
+        Don't hesitate to reach out — I'd love to chat.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:jao203@scarletmail.rutgers.edu" class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <span>jao203@scarletmail.rutgers.edu</span>
+        </a>
+        <a href="tel:9733382307" class="contact-item">
+          <span class="contact-icon">📞</span>
+          <span>(973) 338-2307</span>
+        </a>
+        <a href="https://www.linkedin.com/in/jessica-ojeda-063a89260" target="_blank" rel="noopener" class="contact-item">
+          <span class="contact-icon">🔗</span>
+          <span>linkedin.com/in/jessica-ojeda</span>
+        </a>
+      </div>
+      <a href="mailto:jao203@scarletmail.rutgers.edu" class="btn btn-primary contact-btn">Say Hello</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Jessica Ojeda · Newark, NJ</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
